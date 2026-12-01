@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Görevli Paneli — Poliklinik Sıra Ekranı</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3EA1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body class="panel">
+  <header class="panel-ust">
+    <div>
+      <h1>Görevli Paneli</h1>
+      <p id="kurum" class="panel-alt"></p>
+    </div>
+    <label class="oda-secimi">Oda
+      <select id="oda"></select>
+    </label>
+  </header>
+
+  <main class="panel-govde">
+    <section class="kart odadaki">
+      <h2>Odadaki hasta</h2>
+      <div id="odadaki-no" class="odadaki-no">—</div>
+      <p id="odadaki-bilgi" class="soluk">Bu odada bugün henüz çağrı yapılmadı.</p>
+    </section>
+
+    <section class="kart islemler">
+      <button id="siradaki" class="dugme buyuk" type="button">Sıradakini çağır <kbd>Enter</kbd></button>
+      <button id="tekrar" class="dugme ikincil" type="button">Tekrar çağır <kbd>R</kbd></button>
+      <form id="numara-formu" class="numara-formu" autocomplete="off">
+        <input id="numara" type="text" placeholder="A-012" aria-label="Çağrılacak numara" maxlength="6" size="6">
+        <button class="dugme ikincil" type="submit">Numara ile çağır</button>
+      </form>
+    </section>
+
+    <section class="kart bekleyenler">
+      <h2><span id="birim-adi">Birim</span> — <span id="bekleyen-sayi">0</span> kişi bekliyor</h2>
+      <ol id="bekleyen-listesi" class="bekleyen-listesi"></ol>
+    </section>
+  </main>
+
+  <footer class="panel-altbilgi">
+    <span id="mod" class="mod-rozeti"></span>
+    <a href="index.html" target="_blank">Bekleme salonu ekranı</a>
+    <a href="numara.html" target="_blank">Numara kiosku</a>
+    <button id="gun-sifirla" class="dugme-metin tehlike" type="button">Günü sıfırla</button>
+  </footer>
+
+  <div id="bildirim" class="bildirim" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/sira.js"></script>
+  <script src="js/baglanti.js"></script>
+  <script src="js/gorevli.js"></script>
+</body>
+</html>

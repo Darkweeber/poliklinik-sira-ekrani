@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Numara Al — Poliklinik Sıra Ekranı</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3EA1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body class="kiosk">
+  <header class="kiosk-ust">
+    <h1 id="kurum">Poliklinik</h1>
+    <p>Muayene olacağınız bölümü seçerek sıra numaranızı alın.</p>
+  </header>
+
+  <main id="birimler" class="kiosk-birimler"></main>
+
+  <div id="bilet-perdesi" class="bilet-perdesi" hidden>
+    <div class="bilet" role="dialog" aria-modal="true" aria-labelledby="bilet-no">
+      <p id="bilet-kurum" class="bilet-kurum"></p>
+      <p class="bilet-etiket">Sıra numaranız</p>
+      <div id="bilet-no" class="bilet-no"></div>
+      <p id="bilet-birim" class="bilet-birim"></p>
+      <p id="bilet-onunde" class="bilet-onunde"></p>
+      <p id="bilet-zaman" class="bilet-zaman"></p>
+      <div class="bilet-dugmeler">
+        <button id="yazdir" class="dugme ikincil" type="button">Yazdır</button>
+        <button id="kapat" class="dugme" type="button">Tamam</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="kiosk-alt"><span id="mod" class="mod-rozeti"></span></footer>
+  <div id="bildirim" class="bildirim hata" role="alert" hidden></div>
+
+  <script src="js/sira.js"></script>
+  <script src="js/baglanti.js"></script>
+  <script src="js/numara.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bekleme Salonu — Poliklinik Sıra Ekranı</title>
+  <meta name="description" content="Poliklinik bekleme salonları için sesli sıra çağırma ekranı.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3EA1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body class="ekran">
+  <header class="ekran-ust">
+    <div>
+      <h1 id="kurum">Poliklinik</h1>
+      <p class="ust-alt">Hasta Çağrı Sistemi</p>
+    </div>
+    <div class="saat-kutusu">
+      <div id="saat" class="saat">--:--</div>
+      <div id="tarih" class="tarih"></div>
+    </div>
+  </header>
+
+  <main class="ekran-govde">
+    <section class="simdi" aria-live="assertive" aria-atomic="true">
+      <h2>Şimdi çağrılan</h2>
+      <div id="simdi-kart" class="simdi-kart bos">
+        <div id="simdi-no" class="simdi-no">—</div>
+        <div class="simdi-ok" aria-hidden="true">➜</div>
+        <div class="simdi-oda">
+          <span class="etiket">Oda</span>
+          <span id="simdi-oda" class="oda-no">—</span>
+          <span id="simdi-birim" class="birim-adi">Henüz çağrı yapılmadı</span>
+        </div>
+      </div>
+    </section>
+
+    <aside class="gecmis">
+      <h2>Son çağrılanlar</h2>
+      <ol id="gecmis-listesi" class="gecmis-listesi"></ol>
+    </aside>
+  </main>
+
+  <section class="bekleyen-serit" id="bekleyen-serit" aria-label="Bekleyen hasta sayıları"></section>
+
+  <footer class="ekran-alt">
+    <div class="kayan-yazi"><span id="bilgi-metni"></span></div>
+    <span id="mod" class="mod-rozeti"></span>
+    <button id="tam-ekran" class="ikon-dugme" type="button" title="Tam ekran (F)" aria-label="Tam ekran">⛶</button>
+  </footer>
+
+  <div id="ses-perdesi" class="ses-perdesi" role="button" tabindex="0">
+    <div>
+      <div class="ses-ikon">🔊</div>
+      <strong>Sesli anonsu açmak için ekrana dokunun</strong>
+      <p>Tarayıcılar sesi ancak bir dokunuştan sonra çalabilir. Bu işlem bir kez yapılır.</p>
+      <p class="kucuk-not">Demo: <a href="gorevli.html" target="_blank">görevli panelini</a> ve
+        <a href="numara.html" target="_blank">numara kioskunu</a> yeni sekmelerde açın.</p>
+    </div>
+  </div>
+
+  <script src="js/sira.js"></script>
+  <script src="js/baglanti.js"></script>
+  <script src="js/ses.js"></script>
+  <script src="js/ekran.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "kurum": "Örnek Devlet Hastanesi",
+  "bilgiMetni": "Lütfen numaranız ekranda görünene kadar bekleme salonunda bekleyiniz. Acil durumlarda danışma bankosuna başvurunuz.",
+  "birimler": [
+    { "kod": "A", "ad": "Dahiliye", "odalar": ["101", "102"] },
+    { "kod": "B", "ad": "Çocuk Sağlığı", "odalar": ["201"] },
+    { "kod": "C", "ad": "Göz Hastalıkları", "odalar": ["305"] },
+    { "kod": "D", "ad": "Kulak Burun Boğaz", "odalar": ["310"] }
+  ]
+}

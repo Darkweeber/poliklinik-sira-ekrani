@@ -1,0 +1,14 @@
+{
+  "name": "poliklinik-sira-ekrani",
+  "version": "1.0.0",
+  "description": "Poliklinikler için sesli sıra çağırma ekranı, görevli paneli ve numara kiosku — bağımlılıksız Node.js sunucusu",
+  "private": true,
+  "license": "MIT",
+  "author": "Berat Çağlar",
+  "main": "sunucu.js",
+  "scripts": {
+    "start": "node sunucu.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": { "node": ">=18" }
+}
